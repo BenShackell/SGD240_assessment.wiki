@@ -5,10 +5,10 @@
 
 # Sprint 2
  * Generates random hights - Completed
- * Different colours based on how high or low the terrain is
+ * Different colours based on how high or low the terrain is - Completed
 (grey for low terrain, green or mid-leveled terrain and white for high terrain)
 
 # Sprint 3
  * Cave generation
- * Biomes
+ * Biomes - Somewhat started
  * Water
