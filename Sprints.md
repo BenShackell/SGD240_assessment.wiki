@@ -9,6 +9,8 @@
  * (grey for low terrain, green or mid-leveled terrain and white for high terrain)
 
 # Sprint 3
- * Cave generation
- * Biomes - Somewhat started
- * Water
+ * Cave generation - Scrapped
+ * Infinite Generation - Completed
+ * Biomes - Completed
+ * (Flat Plains, Ocean levels, Mountains/Snow)
+ * Water - Completed
